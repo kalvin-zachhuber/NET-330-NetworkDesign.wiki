@@ -1,0 +1,1 @@
+Click any of the links below to access its corresponding tech journal.
