@@ -1,1 +1,3 @@
 Click any of the links below to access its corresponding tech journal.
+
+[Link](https://github.com/kalvin-zachhuber/NET-330-NetworkDesign/wiki/Lab-2%E2%80%901-Subnet-Design-Tech-Journal) to Lab 2-1 Subnet Design Tech Journal
