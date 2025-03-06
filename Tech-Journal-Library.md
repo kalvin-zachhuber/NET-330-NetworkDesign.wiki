@@ -10,3 +10,4 @@ Click any of the links below to access its corresponding tech journal.
 
 [Link](https://github.com/kalvin-zachhuber/NET-330-NetworkDesign/wiki/NAT-PAT-Configuration) to my documentation on PAT configuration
 
+[Link](https://github.com/kalvin-zachhuber/NET-330-NetworkDesign/wiki/NAT-Static-Configuration) to my documentation on static NAT configuration
